@@ -1,0 +1,5 @@
+pandas
+openpyxl
+gender-guesser
+rapidfuzz
+streamlit
