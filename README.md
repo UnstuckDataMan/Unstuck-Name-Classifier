@@ -22,6 +22,5 @@ streamlit run app.py
 
 ### Notes
 - Python version is pinned via `runtime.txt`.
-- No secrets required.
 - Optional manual overrides: edit `overrides.csv` (name,gender_mf).
 
