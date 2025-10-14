@@ -18,7 +18,7 @@ streamlit run app.py
 1. Push this folder to a GitHub repo (e.g. `name-gender-classifier`).
 2. Go to https://share.streamlit.io → **New app** → pick your repo.
 3. Set **Main file path** to `app.py` and **Branch** to `main` (or the one you use).
-4. **Deploy**.
+4. **Deploy**
 
 ### Notes
 - Python version is pinned via `runtime.txt`.
