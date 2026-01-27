@@ -2,7 +2,7 @@ import io
 import pandas as pd
 import streamlit as st
 from classifier import classify_first_name
-
+#Gender Classifier from Name
 st.set_page_config(page_title="Name→Gender Classifier", page_icon="👤", layout="centered")
 st.title("👤 Name → Gender Classifier")
 
